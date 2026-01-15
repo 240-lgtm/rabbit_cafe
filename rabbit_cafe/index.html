@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏠 ウサギカフェ ちいさな耳のしずく | TOP</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>ちいさな耳のしずく</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <div class="slide">
+                        <img src="css/images/双子ちゃん.jpg" alt="お出迎えする白ウサギ">
+                    </div>
+                    <div class="slide">
+                        <img src="css/images/ランド.jpg" alt="おやつを食べる茶色いウサギ">
+                    </div>
+                    <div class="slide">
+                        <img src="css/images/うさカップ.jpg" alt="遊んでいるウサギ">
+                    </div>
+                </div>
+
+                <button class="prev-btn" aria-label="前へ">&#10094;</button>
+                <button class="next-btn" aria-label="次へ">&#10095;</button>
+
+                <div class="dot-container">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <h2>もふもふに癒されるひととき</h2>
+            <p>可愛いウサギたちと触れ合える癒しの空間へようこそ。</p>
+        </section>
+
+        <section id="features">
+            <h3>当カフェの魅力</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <img src="css/images/うさ.jpg" alt="癒しの空間">
+                    <h4>癒しの空間</h4>
+                    <p>厳選された種類のウサギたちと、ゆったりとした時間をお過ごしいただけます。</p>
+                </div>
+                <div class="feature-card">
+                    <img src="css/images/うさカフェ.jpg" alt="こだわりメニュー">
+                    <h4>こだわりメニュー</h4>
+                    <p>ウサギをモチーフにしたスイーツや、自家焙煎のコーヒーをご用意しております。</p>
+                </div>
+                <div class="feature-card">
+                    <img src="css/images/うさちゃん.jpg" alt="ふれあい体験">
+                    <h4>ふれあい体験</h4>
+                    <p>専門スタッフがお手伝いしますので、初めての方でも安心して触れ合えます。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ちいさな耳のしずく. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const wrapper = document.querySelector('.slider-wrapper');
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+
+            let currentIndex = 0;
+            const totalSlides = slides.length;
+
+            function updateSlider() {
+                if (!wrapper) return;
+                wrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+                dots.forEach(dot => dot.classList.remove('active'));
+                if (dots[currentIndex]) dots[currentIndex].classList.add('active');
+            }
+
+            nextBtn.addEventListener('click', () => {
+                currentIndex = (currentIndex + 1) % totalSlides;
+                updateSlider();
+            });
+
+            prevBtn.addEventListener('click', () => {
+                currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+                updateSlider();
+            });
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    currentIndex = index;
+                    updateSlider();
+                });
+            });
+
+            setInterval(() => {
+                currentIndex = (currentIndex + 1) % totalSlides;
+                updateSlider();
+            }, 5000);
+        });
+    </script>
+</body>
+
+</html>

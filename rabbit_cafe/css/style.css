@@ -1,0 +1,484 @@
+/* Google Fontsの読み込み（CSSの1番上に貼ってください） */
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap');
+
+body {
+    font-family: 'Zen Maru Gothic', sans-serif; /* 丸ゴシックに変更 */
+    background-color: #fdfaf5;
+    color: #5d5245;
+}
+
+/* 魅力セクションのグリッドレイアウト */
+#features {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+#features h3 {
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    position: relative;
+    display: inline-block;
+}
+
+#features h3::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background-color: #d2a679;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* 横に並べる */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px); /* マウスを乗せると浮く */
+}
+
+.feature-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.feature-card h4 {
+    margin: 15px 0;
+    color: #8c7156;
+}
+
+.feature-card p {
+    padding: 0 20px 20px;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+/* スライダーに枠線と影を追加 */
+.slider-container {
+    border: 10px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* リセットCSS (基本的な余白などを初期化) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hiragino Kaku Gothic Pro', 'メイリオ', sans-serif;
+    line-height: 1.6;
+    color: #6a546c;
+    /* 🐰 全体の文字色を落ち着いたパープル系に変更 */
+    background-color: #fffaf0;
+    /* クリーミーなオフホワイト (ウサギのような色合い) */
+    font-weight: 500;
+}
+
+/* ヘッダーのスタイル */
+header {
+    background-color: #ffebee;
+    /* 柔らかいピンク (ウサギのような色合い) */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f0d8e4;
+    /* 落ち着いたピンクの境界線 */
+}
+
+header h1 {
+    color: #a05288;
+    /* 落ち着いたパープル系 (維持) */
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+/* ナビゲーションのスタイル */
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+/* 🚀 各ページへのボタンのスタイル (変更なし) 🚀 */
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    /* 文字色を白に */
+    background-color: #d175b3;
+    /* ボタンの背景色（アクセントカラー） */
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 20px;
+    transition: background-color 0.3s, transform 0.1s;
+    font-weight: bold;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    background-color: #a05288;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ------------------------------------------ */
+
+/* メインコンテンツの基本的なスタイル */
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 40px;
+    margin-bottom: 30px;
+    background-color: #fff;
+    /* セクション背景は白 */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* 🌟 見出しのスタイル (色を維持) 🌟 */
+section h2,
+section h3 {
+    text-align: center;
+    color: #a05288;
+    /* 落ち着いたパープル系 */
+    font-weight: 800;
+    margin-bottom: 20px;
+    border-bottom: 2px dashed #f0e6f2;
+    padding-bottom: 10px;
+}
+
+/* TOPページのメインビジュアル */
+#hero {
+    padding: 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+#hero img {
+    max-height: 400px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+#hero h2 {
+    font-size: 2.5em;
+    color: #d175b3;
+    /* アクセントカラー (維持) */
+    font-weight: 900;
+    margin-top: -10px;
+    border: none;
+}
+
+#hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* aboutページのテーブルスタイル */
+#about-info table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+#about-info th,
+#about-info td {
+    border: 1px solid #ffebee;
+    padding: 10px;
+    text-align: left;
+}
+
+#about-info th {
+    background-color: #fce7f0;
+    width: 30%;
+    font-weight: bold;
+    color: #a05288;
+    /* パープル系 (維持) */
+}
+
+/* リストのスタイル */
+section ul {
+    list-style: disc;
+    margin-left: 40px;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+/* お問い合わせフォームのスタイル */
+#contact form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#contact form div {
+    margin-bottom: 15px;
+}
+
+#contact form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 800;
+    color: #a05288;
+    /* パープル系 (維持) */
+}
+
+#contact form input[type="text"],
+#contact form input[type="email"],
+#contact form select,
+#contact form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #f0d8e4;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    color: #6a546c;
+    /* 入力文字の色も本文と合わせる */
+}
+
+#contact form textarea {
+    resize: vertical;
+}
+
+#contact form button {
+    display: block;
+    width: 250px;
+    margin: 30px auto 0;
+    padding: 15px;
+    background-color: #d175b3;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#contact form button:hover {
+    background-color: #a05288;
+}
+
+/* フッターのスタイル */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #f0d8e4;
+    color: #a05288;
+    /* パープル系 (維持) */
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+/* スライドを表示する枠 */
+.slider {
+    width: 100%;
+    max-width: 800px;
+    /* お好みの幅に調整してください */
+    height: 400px;
+    /* お好みの高さに調整してください */
+    margin: 0 auto;
+    overflow: hidden;
+    /* 枠からはみ出た画像を残さない */
+    position: relative;
+}
+
+/* 画像を横一列に並べるコンテナ */
+.slider-inner {
+    display: flex;
+    width: 300%;
+    /* 画像3枚分 (100% × 3) */
+    height: 100%;
+    animation: slide-animation 12s infinite;
+    /* 12秒かけて無限ループ */
+}
+
+/* スライド画像自体の設定 */
+.slider-inner img {
+    width: 33.33%;
+    /* 3枚の場合、1枚あたり1/3の幅 */
+    object-fit: cover;
+    /* 画像の比率を保ったまま枠を埋める */
+}
+
+/* スライドアニメーションの動き */
+@keyframes slide-animation {
+    0% {
+        transform: translateX(0);
+    }
+
+    /* 1枚目表示 */
+    30% {
+        transform: translateX(0);
+    }
+
+    /* 1枚目キープ */
+    33% {
+        transform: translateX(-33.33%);
+    }
+
+    /* 2枚目へ移動 */
+    63% {
+        transform: translateX(-33.33%);
+    }
+
+    /* 2枚目キープ */
+    66% {
+        transform: translateX(-66.66%);
+    }
+
+    /* 3枚目へ移動 */
+    96% {
+        transform: translateX(-66.66%);
+    }
+
+    /* 3枚目キープ */
+    100% {
+        transform: translateX(0);
+    }
+
+    /* 1枚目に戻る */
+}
+
+.slider-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    /* 動くスピード */
+}
+
+.slide {
+    min-width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ボタンのスタイル */
+.prev-btn,
+.next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.prev-btn:hover,
+.next-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}
+
+/* ドットのスタイル */
+.dot-container {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.dot {
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #ff9900;
+    /* カフェのイメージに合わせて変更してください */
+}
+/* スライダーの外枠 */
+.slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px; /* お好みのサイズ */
+    margin: auto;
+    overflow: hidden; /* はみ出た画像を隠す */
+}
+
+/* 画像を横一列に並べる器 */
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* 各スライドの幅を100%に固定 */
+.slide {
+    min-width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    display: block;
+}
+
+/* ドットのスタイル（例） */
+.dot.active {
+    background-color: #333;
+}
+/* スライダーをよりオシャレに */
+.slider-container {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* 柔らかい影 */
+    border: 8px solid #fff; /* 写真の縁取り風 */
+}
+
+/* お知らせ部分をカード風に */
+#info p {
+    border-left: none;
+    border-top: 4px solid #d2a679; /* 上にアクセントライン */
+    transition: transform 0.3s;
+}
+
+#info p:hover {
+    transform: translateY(-5px); /* マウスを乗せると少し浮く */
+}
